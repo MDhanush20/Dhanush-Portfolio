@@ -104,6 +104,13 @@
         }
     },
     {
+        "id":"design-13",
+        "category":"design",
+        "title":"Shoe Ad Poster",
+        "images":["assets/design/Shoe Ad.png"],
+        "description":"My Version of Nike Shoe Ad Poster.",
+    },
+    {
         "id":"develop-1",
         "category":"develop",
         "title":"E-commerce Website",
